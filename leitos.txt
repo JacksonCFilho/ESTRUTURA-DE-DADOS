@@ -1,0 +1,11 @@
+id_leito;num_quarto;ala;tipo;status;id_paciente
+L01;101;Norte;Enfermaria;Ocupado;1
+L02;102;Norte;Apartamento;Ocupado;2
+L03;103;Sul;UTI;Ocupado;3
+L04;104;Sul;Enfermaria;Ocupado;4
+L05;201;Leste;Apartamento;Ocupado;5
+L06;202;Leste;Enfermaria;Ocupado;6
+L07;203;Oeste;UTI;Livre;0
+L08;204;Oeste;Enfermaria;Livre;0
+L09;301;Norte;Apartamento;Livre;0
+L10;302;Sul;UTI;Livre;0

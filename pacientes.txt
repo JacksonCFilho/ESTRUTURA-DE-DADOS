@@ -1,0 +1,11 @@
+id_paciente;nome;idade;sexo;cpf;convenio
+1;Carlos Eduardo Silva;45;M;12345678901;Unimed
+2;Ana Beatriz Lima;28;F;23456789012;Bradesco Saude
+3;Marcos Aurelio Santos;52;M;34567890123;Amil
+4;Juliana Maria Costa;34;F;45678901244;SulAmerica
+5;Roberto Luiz Oliveira;61;M;56789012355;Particular
+6;Camila Vasconcelos;29;F;67890123466;Unimed
+7;Lucas Gabriel Ferreira;19;M;78901234577;Bradesco Saude
+8;Mariana Rocha Alves;41;F;89012345688;Amil
+9;Fernando Henrique Dias;37;M;90123456799;Particular
+10;Patricia Souza Ribeiro;50;F;01234567800;SulAmerica

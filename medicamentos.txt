@@ -1,0 +1,8 @@
+codigo_medicamento;nome;quantidade;validade;preco
+101;Novalgina 500mg;150;2027-05-20;12.50
+102;Dimorf 10mg;45;2026-12-15;85.00
+103;Amoxicilina 500mg;80;2027-08-10;34.90
+104;Tylenol 750mg;200;2028-01-30;18.00
+105;Buscopan Composto;120;2027-11-11;22.40
+106;Omeprazol 20mg;90;2027-03-18;28.00
+107;Dexametasona 4mg;60;2026-11-30;15.30
